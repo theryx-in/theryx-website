@@ -336,3 +336,11 @@ h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
 .genie-figure { width: 20px; height: 28px; transform: translate(-50%, -90%); overflow: visible; }
 @keyframes genie-travel { 0% { offset-distance: 0%; opacity: 0; } 10% { opacity: 1; } 78% { opacity: 1; } 92%, 100% { offset-distance: 100%; opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .genie-orbit { animation: none; opacity: 0; } }
+
+/* Genie animated loop: orange trail emerges from the spout, orbits over the word, fades at the G */
+.genie-brand-logo { display: inline-flex; align-items: center; height: 36px; width: auto; overflow: visible; }
+.genie-trail { fill: none; stroke: #F58220; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 95 450; animation: orbitAndFade 3.75s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+.genie-spark { fill: #F58220; opacity: 0; animation: sparkPulse 3.75s ease-in-out infinite; }
+@keyframes orbitAndFade { 0% { stroke-dashoffset: 95; opacity: 0; } 12% { opacity: 1; } 72% { opacity: 1; } 90% { stroke-dashoffset: -335; opacity: 0; } 100% { stroke-dashoffset: -335; opacity: 0; } }
+@keyframes sparkPulse { 0%, 10% { opacity: 0; transform: scale(0.5); } 20% { opacity: 1; transform: scale(1); } 35%, 100% { opacity: 0; transform: scale(0.5); } }
+@media (prefers-reduced-motion: reduce) { .genie-trail, .genie-spark { animation: none; opacity: 0; } }
