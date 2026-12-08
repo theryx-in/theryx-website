@@ -28,7 +28,12 @@
     document.body.classList.add('wiping');
   }
   if (wipeEl) {
-    playWipe();
+    wipeEl.addEventListener('animationend', function () {
+      document.body.classList.remove('wiping');
+    });
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { playWipe(); });
+    });
     document.addEventListener('click', function (e) {
       var a = e.target.closest('a[href]');
       if (!a) return;
@@ -37,7 +42,7 @@
       if (a.target === '_blank' || e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault();
       playWipe();
-      setTimeout(function () { window.location.href = a.href; }, 420);
+      setTimeout(function () { window.location.href = a.href; }, 900);
     });
   }
 

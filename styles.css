@@ -277,13 +277,19 @@ button { cursor: pointer; }
 
 /* Maze-line wipe — a thin orange line draws across the screen on page
    change, like the Maze-to-Line logo straightening into a line */
-.page-wipe { position: fixed; left: 0; right: 0; top: 50%; height: 3px; background: var(--accent); transform: scaleX(0); transform-origin: left center; pointer-events: none; z-index: 9999; }
-body.wiping .page-wipe { animation: maze-wipe 0.5s ease forwards; }
+.page-wipe { position: fixed; left: 0; right: 0; top: 50%; height: 4px; background: var(--accent); box-shadow: 0 0 12px rgba(245,130,32,0.6); transform: scaleX(0); transform-origin: left center; pointer-events: none; z-index: 9999; }
+body.wiping .page-wipe { animation: maze-wipe 1.15s ease forwards; }
 @keyframes maze-wipe {
   0% { transform: scaleX(0); opacity: 1; }
-  60% { transform: scaleX(1); opacity: 1; }
+  48% { transform: scaleX(1); opacity: 1; }
+  74% { transform: scaleX(1); opacity: 1; }
   100% { transform: scaleX(1); opacity: 0; }
 }
+@keyframes maze-wipe-fade {
+  0% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
+}
 @media (prefers-reduced-motion: reduce) {
-  body.wiping .page-wipe { animation: none; }
+  body.wiping .page-wipe { animation: maze-wipe-fade 1.15s ease forwards; transform: scaleX(1); }
 }
