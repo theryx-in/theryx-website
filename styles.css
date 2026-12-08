@@ -132,7 +132,7 @@ button { cursor: pointer; }
 .footer-col h4 { font-size: 13px; font-weight: 700; color: #FFFFFF; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
 .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
 .footer-col a { font-size: 14px; color: var(--muted); }
-.footer-col a:hover { color: var(--text); }
+.footer-col a:hover { color: #FFFFFF; }
 .footer-bottom { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--border-light); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: #7b8694; }
 /* Page hero (inner pages) */
 .page-hero { padding: 64px 0; background: linear-gradient(180deg, #ffffff 0%, #F7F8FA 100%); border-bottom: 1px solid var(--border-light); }
