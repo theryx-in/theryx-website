@@ -129,7 +129,7 @@ button { cursor: pointer; }
 .footer-inner { display: flex; justify-content: space-between; gap: 32px; align-items: flex-start; }
 .footer-brand p { margin-top: 12px; color: var(--muted); font-size: 14px; line-height: 1.75; max-width: 300px; }
 .footer-cols { display: flex; gap: 56px; flex-wrap: wrap; }
-.footer-col h4 { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+.footer-col h4 { font-size: 13px; font-weight: 700; color: #FFFFFF; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
 .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
 .footer-col a { font-size: 14px; color: var(--muted); }
 .footer-col a:hover { color: var(--text); }
