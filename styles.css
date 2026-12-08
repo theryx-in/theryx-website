@@ -277,5 +277,6 @@ button { cursor: pointer; }
 
 }
 
-.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; box-shadow: none; }
+.btn-disabled { background: #DDE1E8; color: #6B7280; border-color: transparent; box-shadow: none; cursor: not-allowed; pointer-events: none; }
+.btn:disabled { background: #DDE1E8; color: #6B7280; border-color: transparent; opacity: 1; cursor: not-allowed; transform: none; box-shadow: none; }
 .demo-note { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
