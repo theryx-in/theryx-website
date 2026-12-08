@@ -90,7 +90,54 @@
 
         <!-- Genie -->
         <div class="product-card" id="theryx-genie">
-          <div class="genie-title" style="display:flex;align-items:center;gap:10px;margin-bottom:8px;position:relative"><span class="anim-icon genie-wrap" aria-hidden="true"><img src="genie-logo.png" alt="" style="width:36px;height:36px;flex-shrink:0"></span><h3 style="margin:0">Genie</h3><svg class="genie-trail-svg" viewBox="0 0 160 56" aria-hidden="true"><path class="genie-trail" d="M 36 18 C 44 2, 80 0, 110 4 C 140 8, 152 18, 150 30 C 148 44, 130 52, 100 52 C 75 52, 58 48, 52 40" /><circle class="genie-spark" cx="38" cy="14" r="2" /></svg><span class="genie-orbit" aria-hidden="true"><svg class="genie-figure" viewBox="0 0 24 30" width="24" height="30"><path d="M12 29 C9 26.5 7 23.5 8 20.5 C8.6 19 10.2 18 12 18 C13.8 18 15.4 19 16 20.5 C17 23.5 15 26.5 12 29 Z" fill="#F58220" opacity="0.95"/><path d="M12 18 C10.5 16.5 10 14.5 11.5 12.5 L12.5 12.5 C14 14.5 13.5 16.5 12 18 Z" fill="#F58220"/><path d="M11.5 13.5 L5 11 M12.5 13.5 L19 11" stroke="#F58220" stroke-width="1.8" stroke-linecap="round" fill="none"/><circle cx="12" cy="9" r="4.2" fill="#F58220"/><path d="M7.8 8.5 C8.5 4.5 11 2.5 12 1 C13 2.5 15.5 4.5 16.2 8.5 C14.5 7 9.5 7 7.8 8.5 Z" fill="#F58220"/><circle cx="12" cy="1.2" r="1.3" fill="#F58220"/><circle cx="10.4" cy="9" r="0.7" fill="#1F2D50"/><circle cx="13.6" cy="9" r="0.7" fill="#1F2D50"/></svg></span></div>
+          <div class="genie-title" style="display:flex;align-items:center;margin-bottom:8px"><svg viewBox="0 0 215 64" height="36" style="display:block" xmlns="http://w3.org" role="img" aria-label="Genie Logo">
+  <style>
+    .genie-trail {
+      fill: none;
+      stroke: #EE8A28;
+      stroke-width: 3.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 95 450;
+      animation: orbitAndFade 3.75s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    .genie-spark {
+      fill: #EE8A28;
+      opacity: 0;
+      animation: sparkPulse 3.75s ease-in-out infinite;
+    }
+    @keyframes orbitAndFade {
+      0% { stroke-dashoffset: 95; opacity: 0; }
+      12% { opacity: 1; }
+      72% { opacity: 1; }
+      90% { stroke-dashoffset: -335; opacity: 0; }
+      100% { stroke-dashoffset: -335; opacity: 0; }
+    }
+    @keyframes sparkPulse {
+      0%, 10% { opacity: 0; transform: scale(0.5); }
+      20% { opacity: 1; transform: scale(1); }
+      35%, 100% { opacity: 0; transform: scale(0.5); }
+    }
+  </style>
+
+  <!-- Magic Lamp (Deep Navy #1B263B) -->
+  <g fill="none" stroke="#1B263B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 19 32 C 10 30, 10 41, 19 40" />
+    <path d="M 20 31 C 28 31, 38 31, 47 26 C 51 24, 54 25, 55 27 C 50 30, 46 36, 41 42 C 36 47, 25 47, 21 41 C 18 37, 18 33, 20 31 Z" />
+    <path d="M 24 31 C 26 26, 36 26, 38 31" />
+    <circle cx="31" cy="23.5" r="2.2" />
+    <path d="M 26 46 L 23 51 L 39 51 L 36 46" />
+  </g>
+
+  <!-- Brand Wordmark "Genie" -->
+  <text x="68" y="45" fill="#1B263B" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="-0.5">
+    Genie
+  </text>
+
+  <!-- Orange Genie Orbit Trail -->
+  <path class="genie-trail" d="M 55 26 C 62 12, 85 8, 125 8 C 165 8, 182 18, 182 33 C 182 48, 162 55, 125 55 C 95 55, 80 51, 75 44" />
+  <circle class="genie-spark" cx="58" cy="22" r="2" />
+</svg></div>
           <div class="product-tagline">Your smart AI assistant for everyday work.</div>
           <p>An AI assistant that helps you get answers faster and handle routine work &mdash; practical, business-ready AI, built into our own products first. Its first job is inside KalvineX: answering everyday school questions, drafting parent messages and fee reminders, and summarising a class or a student.</p>
           <ul class="check-list">

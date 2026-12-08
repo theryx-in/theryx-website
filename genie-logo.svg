@@ -1,0 +1,48 @@
+<svg viewBox="0 0 215 64" height="36" xmlns="http://w3.org" role="img" aria-label="Genie Logo">
+  <style>
+    .genie-trail {
+      fill: none;
+      stroke: #EE8A28;
+      stroke-width: 3.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 95 450;
+      animation: orbitAndFade 3.75s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    .genie-spark {
+      fill: #EE8A28;
+      opacity: 0;
+      animation: sparkPulse 3.75s ease-in-out infinite;
+    }
+    @keyframes orbitAndFade {
+      0% { stroke-dashoffset: 95; opacity: 0; }
+      12% { opacity: 1; }
+      72% { opacity: 1; }
+      90% { stroke-dashoffset: -335; opacity: 0; }
+      100% { stroke-dashoffset: -335; opacity: 0; }
+    }
+    @keyframes sparkPulse {
+      0%, 10% { opacity: 0; transform: scale(0.5); }
+      20% { opacity: 1; transform: scale(1); }
+      35%, 100% { opacity: 0; transform: scale(0.5); }
+    }
+  </style>
+
+  <!-- Magic Lamp (Deep Navy #1B263B) -->
+  <g fill="none" stroke="#1B263B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 19 32 C 10 30, 10 41, 19 40" />
+    <path d="M 20 31 C 28 31, 38 31, 47 26 C 51 24, 54 25, 55 27 C 50 30, 46 36, 41 42 C 36 47, 25 47, 21 41 C 18 37, 18 33, 20 31 Z" />
+    <path d="M 24 31 C 26 26, 36 26, 38 31" />
+    <circle cx="31" cy="23.5" r="2.2" />
+    <path d="M 26 46 L 23 51 L 39 51 L 36 46" />
+  </g>
+
+  <!-- Brand Wordmark "Genie" -->
+  <text x="68" y="45" fill="#1B263B" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="-0.5">
+    Genie
+  </text>
+
+  <!-- Orange Genie Orbit Trail -->
+  <path class="genie-trail" d="M 55 26 C 62 12, 85 8, 125 8 C 165 8, 182 18, 182 33 C 182 48, 162 55, 125 55 C 95 55, 80 51, 75 44" />
+  <circle class="genie-spark" cx="58" cy="22" r="2" />
+</svg>
