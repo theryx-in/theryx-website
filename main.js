@@ -17,6 +17,23 @@
     });
   }
 
+
+  // Scroll reveal — Home page sections fade in as you scroll to them
+  var revealEls = document.querySelectorAll('.reveal');
+  if (revealEls.length && 'IntersectionObserver' in window) {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('visible'); });
+  }
+
   // Pre-select product on the contact form (e.g., contact.html?product=digimark)
   var params = new URLSearchParams(window.location.search);
   var product = params.get('product');
@@ -63,7 +80,7 @@
 
     var nameOk = name.length >= 2;
     var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-    var phoneOk = phoneDigits.length >= 7 && phoneDigits.length <= 15;
+    var phoneOk = phoneDigits.length === 0 || (phoneDigits.length >= 7 && phoneDigits.length <= 15);
     var messageOk = message.length >= 10;
 
     setError('name', !nameOk);
@@ -73,7 +90,7 @@
 
     if (!nameOk) errors.push('Full name (at least 2 characters)');
     if (!emailOk) errors.push('a valid email address');
-    if (!phoneOk) errors.push('a valid phone number (7–15 digits)');
+    if (!phoneOk) errors.push('a valid phone number (7–15 digits, if given)');
     if (!messageOk) errors.push('a message of at least 10 characters');
 
     if (errors.length) {
