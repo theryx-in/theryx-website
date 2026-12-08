@@ -12,7 +12,7 @@ Products:
 ## Site
 
 - Home, Products, About, Contact — static HTML/CSS/JS
-- Theme: dark red `#911825`, light gray `#f4f4f2`, white `#ffffff`
+- Theme: Navy `#1F2D50`, Orange `#F58220`, light gray `#f4f4f2`, white `#ffffff` — Maze-to-Line logo (logo-mark.png), simplified Maze favicon
 - Contact email: enquire@theryx.in
 - KalvineX demo lives in `kalvinex-demo/` — beige `#EBF0EA`, text `#515654`, green `#4FB28F`
 
