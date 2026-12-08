@@ -292,6 +292,6 @@ h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
 
 /* Hero maze — large maze mark, faint, behind the hero on the right */
 .hero { position: relative; overflow: hidden; }
-.hero-maze { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); width: 520px; max-width: none; opacity: 0.09; pointer-events: none; }
+.hero-maze { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); width: 520px; max-width: none; opacity: 0.16; pointer-events: none; }
 .hero-inner { position: relative; }
-@media (max-width: 768px) { .hero-maze { width: 300px; right: 8px; opacity: 0.07; } }
+@media (max-width: 768px) { .hero-maze { width: 300px; right: 8px; opacity: 0.12; } }
