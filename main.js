@@ -17,7 +17,7 @@
     });
   }
 
-  // Pre-select product on the contact form (e.g., contact.html?product=sales-board)
+  // Pre-select product on the contact form (e.g., contact.html?product=digimark)
   var params = new URLSearchParams(window.location.search);
   var product = params.get('product');
   var select = document.getElementById('interest');

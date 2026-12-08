@@ -6,7 +6,7 @@ Official website for Theryx (theryx.in), a solution provider for schools, teams,
 
 Products:
 - **KalvineX** — School Management System for K-12 schools in India (Available now)
-- **Sales Board** — Sales Tracking Solution (Coming soon)
+- **TheryX digiMark** — Your Digital Marketing companion (In development)
 - **Theryx Genie** — AI-Powered Assistant (Coming soon)
 
 ## Site
