@@ -284,3 +284,8 @@ button { cursor: pointer; }
 
 /* Serif headings — all pages, h1/h2 only; body stays Inter */
 h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
+
+/* Maze divider — a small right-angle bend straightening into a line, like the logo */
+.accent-word { color: var(--accent); }
+.maze-divider { width: 72px; height: 18px; border-top: 3px solid var(--accent); border-left: 3px solid var(--primary); margin-bottom: 18px; }
+.section-heading.centered .maze-divider { margin-left: auto; margin-right: auto; }
