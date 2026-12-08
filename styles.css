@@ -297,3 +297,19 @@ h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
 @media (max-width: 768px) { .hero-maze { width: 300px; right: 8px; opacity: 0.12; } }
 
 .hero-copy .hero-actions { margin-top: 28px; }
+
+/* Animated product icons — TheryX Lab only, 28px, looping, no transitions elsewhere */
+.anim-icon { width: 28px; height: 28px; flex-shrink: 0; overflow: visible; }
+.anim-book .book-page { transform-origin: 14px 15px; animation: page-flip 2.4s ease-in-out infinite; }
+@keyframes page-flip { 0%, 20% { transform: rotateY(0deg); opacity: 0.85; } 50% { transform: rotateY(-62deg); opacity: 0.35; } 80%, 100% { transform: rotateY(0deg); opacity: 0.85; } }
+.anim-genie .genie-wisp { transform-origin: 14px 9px; animation: genie-rise 2.8s ease-in-out infinite; }
+.anim-genie .genie-wisp2 { animation: genie-rise 2.8s ease-in-out 0.35s infinite; }
+.anim-genie .genie-wisp3 { animation: genie-rise 2.8s ease-in-out 0.7s infinite; }
+@keyframes genie-rise { 0% { transform: translateY(3px); opacity: 0; } 35% { opacity: 1; } 70% { transform: translateY(-4px); opacity: 1; } 100% { transform: translateY(-7px); opacity: 0; } }
+.anim-mega .mega-wave { animation: mega-ping 1.8s ease-out infinite; transform-origin: 25px 12px; }
+.anim-mega .mega-wave2 { animation: mega-ping 1.8s ease-out 0.45s infinite; transform-origin: 25px 12px; }
+@keyframes mega-ping { 0% { transform: scale(0.7); opacity: 0; } 30% { opacity: 1; } 100% { transform: scale(1.25); opacity: 0; } }
+.anim-bars .bar { transform-origin: bottom; transform-box: fill-box; animation: bar-rise 2.2s ease-in-out infinite; }
+.anim-bars .bar2 { animation-delay: 0.25s; } .anim-bars .bar3 { animation-delay: 0.5s; } .anim-bars .bar4 { animation-delay: 0.75s; }
+@keyframes bar-rise { 0%, 15% { transform: scaleY(0.25); } 55% { transform: scaleY(1); } 85%, 100% { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .anim-icon * { animation: none !important; } }
