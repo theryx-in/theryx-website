@@ -1,0 +1,287 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - KalvineX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark sm">K</span>
+        <div>
+          <span class="sidebar-brand-name">KalvineX</span>
+          <span class="sidebar-brand-sub">Greenfield Public School</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <span class="sidebar-label">Main</span>
+        <a class="nav-item active" href="dashboard.html">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+          <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="students.html">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></span>
+          <span>Students</span>
+        </a>
+        <a class="nav-item" href="teachers.html">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+          <span>Teachers</span>
+        </a>
+        <a class="nav-item" href="attendance.html">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l2 2 4-4"/><path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></span>
+          <span>Attendance</span>
+        </a>
+        <a class="nav-item" href="fees.html">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+          <span>Fees</span>
+        </a>
+      </div>
+
+      <div class="sidebar-section">
+        <span class="sidebar-label">Other</span>
+        <a class="nav-item" href="index.html">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg></span>
+          <span>Back to website</span>
+        </a>
+      </div>
+
+      <div class="sidebar-spacer"></div>
+
+      <div class="sidebar-foot">
+        <div class="school-card">
+          <div class="school-avatar">GP</div>
+          <div>
+            <span class="school-card-name">Greenfield Public School</span>
+            <span class="school-card-meta">Growth plan &bull; 3 branches</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="page-title">
+            <h1>Dashboard</h1>
+            <p>Overview of your school performance</p>
+          </div>
+          <div class="branch-switch">
+            <label for="branch">Branch</label>
+            <select class="form-select sm" id="branch">
+              <option value="all" selected>All branches</option>
+              <option value="main">Main Campus</option>
+              <option value="north">North Wing</option>
+              <option value="primary">Primary Block</option>
+            </select>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="badge badge-blue">AY 2026-27</span>
+          <div class="user-chip">
+            <div class="avatar">AR</div>
+            <div class="user-chip-info">
+              <span class="user-chip-name">Anita Rao</span>
+              <span class="user-chip-role">School Admin</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="notice-bar">
+          <strong>Multi-branch view:</strong> You are viewing combined data for all 3 branches. Use the branch filter to see a single campus.
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-top">
+              <span class="stat-label">Total students</span>
+              <div class="stat-icon blue">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+              </div>
+            </div>
+            <div class="stat-value">1,248</div>
+            <div class="stat-meta"><span class="up">+32</span> admissions this month</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top">
+              <span class="stat-label">Teachers</span>
+              <div class="stat-icon green">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+            </div>
+            <div class="stat-value">86</div>
+            <div class="stat-meta">Across 3 branches</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top">
+              <span class="stat-label">Attendance today</span>
+              <div class="stat-icon yellow">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+              </div>
+            </div>
+            <div class="stat-value">94.2%</div>
+            <div class="stat-meta"><span class="up">+1.2%</span> vs last week</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top">
+              <span class="stat-label">Fees due (this month)</span>
+              <div class="stat-icon red">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+              </div>
+            </div>
+            <div class="stat-value">&#8377;4.2L</div>
+            <div class="stat-meta">62 students with pending dues</div>
+          </div>
+        </div>
+
+        <!-- Charts / panels row -->
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3>Fee collection overview</h3>
+                <p>Collected vs pending for the current academic year</p>
+              </div>
+              <span class="badge badge-gray">AY 2026-27</span>
+            </div>
+            <div class="card-body">
+              <div style="display: flex; gap: 24px; margin-bottom: 20px; flex-wrap: wrap;">
+                <div><span class="muted small">Collected</span><div style="font-size: 22px; font-weight: 700; color: #179a6a;">&#8377;38.6L</div></div>
+                <div><span class="muted small">Pending</span><div style="font-size: 22px; font-weight: 700; color: #dc4a4a;">&#8377;7.4L</div></div>
+                <div><span class="muted small">Total expected</span><div style="font-size: 22px; font-weight: 700; color: #17202e;">&#8377;46.0L</div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-top"><span class="name">Main Campus</span><span class="val">&#8377;18.2L / &#8377;21.0L</span></div>
+                <div class="progress-track"><div class="progress-fill green" style="width: 87%;"></div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-top"><span class="name">North Wing</span><span class="val">&#8377;12.8L / &#8377;15.5L</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 83%;"></div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-top"><span class="name">Primary Block</span><span class="val">&#8377;7.6L / &#8377;9.5L</span></div>
+                <div class="progress-track"><div class="progress-fill yellow" style="width: 80%;"></div></div>
+              </div>
+              <p class="small muted" style="margin-top: 16px;">Collection rate: <strong style="color:#3f4855;">83.9%</strong> across all branches.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3>Today's attendance</h3>
+                <p>Branch-wise attendance snapshot</p>
+              </div>
+              <a class="link small" href="attendance.html">View all</a>
+            </div>
+            <div class="card-body">
+              <div class="simple-list">
+                <div class="simple-list-item">
+                  <div>
+                    <div class="list-title">Main Campus</div>
+                    <div class="list-sub">520 / 548 students present</div>
+                  </div>
+                  <span class="badge badge-green">94.9%</span>
+                </div>
+                <div class="simple-list-item">
+                  <div>
+                    <div class="list-title">North Wing</div>
+                    <div class="list-sub">398 / 426 students present</div>
+                  </div>
+                  <span class="badge badge-green">93.4%</span>
+                </div>
+                <div class="simple-list-item">
+                  <div>
+                    <div class="list-title">Primary Block</div>
+                    <div class="list-sub">258 / 274 students present</div>
+                  </div>
+                  <span class="badge badge-yellow">94.2%</span>
+                </div>
+                <div class="simple-list-item">
+                  <div>
+                    <div class="list-title">Overall</div>
+                    <div class="list-sub">1,176 / 1,248 students present</div>
+                  </div>
+                  <span class="badge badge-blue">94.2%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent students table -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Recent admissions</h3>
+              <p>Latest students added across branches</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="students.html">View all students</a>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Student</th>
+                  <th>Class</th>
+                  <th>Branch</th>
+                  <th>Admission date</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="td-name">Aarav Sharma</span><span class="td-sub">ADM-2026-1248</span></td>
+                  <td>Class 8 - A</td>
+                  <td>Main Campus</td>
+                  <td>10 Dec 2026</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Diya Patel</span><span class="td-sub">ADM-2026-1247</span></td>
+                  <td>Class 5 - B</td>
+                  <td>Primary Block</td>
+                  <td>09 Dec 2026</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Mohammed Irfan</span><span class="td-sub">ADM-2026-1246</span></td>
+                  <td>Class 10 - A</td>
+                  <td>North Wing</td>
+                  <td>08 Dec 2026</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Sneha Reddy</span><span class="td-sub">ADM-2026-1245</span></td>
+                  <td>Class 6 - C</td>
+                  <td>Main Campus</td>
+                  <td>08 Dec 2026</td>
+                  <td><span class="badge badge-yellow">Pending docs</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Arjun Nair</span><span class="td-sub">ADM-2026-1244</span></td>
+                  <td>Class 3 - A</td>
+                  <td>Primary Block</td>
+                  <td>07 Dec 2026</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

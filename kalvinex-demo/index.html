@@ -1,0 +1,384 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KalvineX - School Management Software for Indian Schools</title>
+  <meta name="description" content="A clean, simple school management system for K-12 schools in India. Manage students, teachers, attendance, and fees across single or multiple branches.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">K</span>
+        <span>KalvineX</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#modules">Modules</a>
+        <a href="#multibranch">Single &amp; Multi-branch</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="login.html">Log in</a>
+        <a class="btn btn-primary" href="login.html">Get started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">A Theryx product &bull; Built for K-12 schools in India</span>
+        <h1>School operations, made simple.</h1>
+        <p class="lead">KalvineX brings admissions, staff, attendance, and fee collection into one clean workspace. Built to work just as well for a single campus or a multi-branch school group.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="login.html">View product demo</a>
+          <a class="btn btn-outline" href="#pricing">See pricing</a>
+        </div>
+        <ul class="hero-points">
+          <li><span class="check">&#10003;</span> Single or multi-branch ready</li>
+          <li><span class="check">&#10003;</span> Role-based access</li>
+          <li><span class="check">&#10003;</span> Made for Indian schools</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-label="Product preview">
+        <div class="product-preview">
+          <div class="preview-top">
+            <div class="preview-dots"><span></span><span></span><span></span></div>
+            <div class="preview-branch">Branch: <strong>All branches</strong></div>
+          </div>
+          <div class="preview-body">
+            <aside class="mini-sidebar">
+              <div class="mini-brand"><span class="mini-brand-mark">K</span> KalvineX</div>
+              <div class="mini-nav-item active"><span class="mini-dot"></span> Dashboard</div>
+              <div class="mini-nav-item"><span class="mini-dot"></span> Students</div>
+              <div class="mini-nav-item"><span class="mini-dot"></span> Teachers</div>
+              <div class="mini-nav-item"><span class="mini-dot"></span> Attendance</div>
+              <div class="mini-nav-item"><span class="mini-dot"></span> Fees</div>
+            </aside>
+            <div class="mini-main">
+              <div class="mini-main-header">
+                <div>
+                  <h4>Dashboard</h4>
+                  <p>Greenfield Public School &bull; AY 2026-27</p>
+                </div>
+                <span class="mini-select">This month &#9662;</span>
+              </div>
+              <div class="mini-stats">
+                <div class="mini-stat">
+                  <span class="mini-stat-label">Total students</span>
+                  <span class="mini-stat-value">1,248</span>
+                  <span class="mini-stat-note up">+32 this month</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-label">Teachers</span>
+                  <span class="mini-stat-value">86</span>
+                  <span class="mini-stat-note">Across 3 branches</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-label">Attendance</span>
+                  <span class="mini-stat-value">94%</span>
+                  <span class="mini-stat-note up">Today</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-label">Fees due</span>
+                  <span class="mini-stat-value">&#8377;4.2L</span>
+                  <span class="mini-stat-note">This month</span>
+                </div>
+              </div>
+              <div class="mini-panels">
+                <div class="mini-panel">
+                  <div class="mini-panel-title">Fee collection <span>Last 6 months</span></div>
+                  <div class="mini-bar-chart">
+                    <div class="mini-bar-wrap"><div class="mini-bar" style="height:45%;"></div><span class="mini-bar-label">Jan</span></div>
+                    <div class="mini-bar-wrap"><div class="mini-bar" style="height:58%;"></div><span class="mini-bar-label">Feb</span></div>
+                    <div class="mini-bar-wrap"><div class="mini-bar" style="height:52%;"></div><span class="mini-bar-label">Mar</span></div>
+                    <div class="mini-bar-wrap"><div class="mini-bar" style="height:70%;"></div><span class="mini-bar-label">Apr</span></div>
+                    <div class="mini-bar-wrap"><div class="mini-bar" style="height:64%;"></div><span class="mini-bar-label">May</span></div>
+                    <div class="mini-bar-wrap"><div class="mini-bar highlight" style="height:82%;"></div><span class="mini-bar-label">Jun</span></div>
+                  </div>
+                </div>
+                <div class="mini-panel">
+                  <div class="mini-panel-title">Recent payments <span>Today</span></div>
+                  <div class="mini-list-row"><span class="name">Aarav Sharma</span><span class="mini-pill paid">Paid</span></div>
+                  <div class="mini-list-row"><span class="name">Diya Patel</span><span class="mini-pill paid">Paid</span></div>
+                  <div class="mini-list-row"><span class="name">Rohan Kumar</span><span class="mini-pill pending">Due</span></div>
+                  <div class="mini-list-row"><span class="name">Ananya Iyer</span><span class="mini-pill pending">Due</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <div class="trust-strip">
+    <div class="container">
+      <p>Designed for the everyday workflows of Indian schools</p>
+      <div class="trust-items">
+        <span>CBSE &amp; State Board</span>
+        <span>Single campus</span>
+        <span>Multi-branch groups</span>
+        <span>Admin, Teacher &amp; Staff roles</span>
+        <span>INR-ready fee tracking</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-heading centered">
+        <span class="eyebrow">Why KalvineX</span>
+        <h2>Everything you need to run the school day</h2>
+        <p>A focused set of tools that keeps your front office, teachers, and management on the same page.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1-5h16l1 5"/><path d="M3 9v10a1 1 0 001 1h16a1 1 0 001-1V9"/><path d="M9 21v-6h6v6"/></svg>
+          </div>
+          <h3>Built for single &amp; multi-branch</h3>
+          <p>Run one campus or an entire school group from the same account. Switch between branches or view all-branch reports in one click.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3>Clear roles &amp; permissions</h3>
+          <p>Give admins, teachers, and office staff the right level of access. Everyone sees what they need, nothing more.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 15h4M7 11h2"/></svg>
+          </div>
+          <h3>Fee tracking made for India</h3>
+          <p>Track collections, dues, and payment status in INR. See what's paid, what's pending, and follow up on time.</p>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- Modules -->
+  <section class="modules" id="modules">
+    <div class="container module-layout">
+      <div class="module-copy">
+        <span class="eyebrow">Core modules</span>
+        <h2>Start with the essentials. Grow from there.</h2>
+        <p style="color: var(--muted); font-size: 17px; line-height: 1.75; margin-bottom: 8px;">The MVP covers the day-to-day work every school handles &mdash; from admissions to fee collection. No clutter, no steep learning curve.</p>
+        <ul class="module-points">
+          <li>
+            <span class="point-icon">1</span>
+            <div>
+              <strong>Set up your school in minutes</strong>
+              <span>Add your school details, branches, classes, and academic year to get started.</span>
+            </div>
+          </li>
+          <li>
+            <span class="point-icon">2</span>
+            <div>
+              <strong>Bring your team and students in</strong>
+              <span>Create staff accounts, assign roles, and add student records with the details that matter.</span>
+            </div>
+          </li>
+          <li>
+            <span class="point-icon">3</span>
+            <div>
+              <strong>Run daily operations smoothly</strong>
+              <span>Mark attendance, track fees, and see the full picture from a single dashboard.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="module-cards">
+        <div class="module-card">
+          <span class="module-tag">Module</span>
+          <h3>Dashboard</h3>
+          <p>A clear overview of students, staff, attendance, and fee collection &mdash; filtered by branch or across all branches.</p>
+        </div>
+        <div class="module-card">
+          <span class="module-tag">Module</span>
+          <h3>Students</h3>
+          <p>Manage admissions, student profiles, class and section assignments, and guardian details in one place.</p>
+        </div>
+        <div class="module-card">
+          <span class="module-tag">Module</span>
+          <h3>Teachers &amp; Staff</h3>
+          <p>Maintain staff profiles, subjects, branch assignments, and role-based access for your team.</p>
+        </div>
+        <div class="module-card">
+          <span class="module-tag">Module</span>
+          <h3>Attendance</h3>
+          <p>Mark daily attendance by class and section, track absentees, and spot patterns early.</p>
+        </div>
+        <div class="module-card">
+          <span class="module-tag">Module</span>
+          <h3>Fees</h3>
+          <p>Record payments, track dues, and see collection summaries with an INR-friendly view.</p>
+        </div>
+        <div class="module-card">
+          <span class="module-tag">Built in</span>
+          <h3>Roles &amp; branches</h3>
+          <p>Admin, teacher, and staff roles with branch-level access control from day one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Single vs Multi-branch -->
+  <section class="multibranch" id="multibranch">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Flexible by design</span>
+        <h2>Works for one school. Ready for many.</h2>
+        <p>Whether you run a single campus or a growing group of schools, KalvineX adapts to your structure without extra complexity.</p>
+      </div>
+      <div class="branch-compare">
+        <div class="branch-panel">
+          <div class="panel-top">
+            <div>
+              <h3>Single-branch school</h3>
+              <p>Simple setup, no clutter</p>
+            </div>
+            <span class="badge badge-gray">Starter friendly</span>
+          </div>
+          <p class="panel-desc">Perfect for independent schools that want a clean system for daily operations without the overhead of branch management.</p>
+          <ul class="check-list">
+            <li>One workspace for your entire school</li>
+            <li>All modules work out of the box with no branch setup</li>
+            <li>Simple dashboard with school-wide stats</li>
+            <li>Add branches later when you expand &mdash; no migration needed</li>
+          </ul>
+        </div>
+        <div class="branch-panel featured">
+          <div class="panel-top">
+            <div>
+              <h3>Multi-branch school group</h3>
+              <p>Central control, branch-level clarity</p>
+            </div>
+            <span class="badge badge-blue">Multi-branch</span>
+          </div>
+          <p class="panel-desc">For school groups that need visibility across campuses while giving each branch the tools to manage its own day-to-day work.</p>
+          <ul class="check-list">
+            <li>Switch between branches or view "All branches" at once</li>
+            <li>Branch-wise students, teachers, attendance, and fees</li>
+            <li>Consolidated dashboard for management overview</li>
+            <li>Assign staff to one or more branches with the right access</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- Pricing -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-heading centered">
+        <span class="eyebrow">Simple pricing</span>
+        <h2>Plans that fit your school</h2>
+        <p>Start small and upgrade as you grow. All plans are billed in INR.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="plan-name">Starter</div>
+          <p class="plan-desc">For a single school getting started with digital operations.</p>
+          <div class="plan-price">
+            <span class="amount">&#8377;1,999</span>
+            <span class="period">/ month</span>
+          </div>
+          <ul class="plan-features">
+            <li>1 branch</li>
+            <li>Up to 300 students</li>
+            <li>Dashboard, Students, Teachers</li>
+            <li>Attendance &amp; Fees</li>
+            <li>Admin + Teacher roles</li>
+            <li>Email support</li>
+          </ul>
+          <a class="btn btn-outline btn-block" href="login.html">Get started</a>
+        </div>
+        <div class="price-card popular">
+          <span class="popular-tag">Most popular</span>
+          <div class="plan-name">Growth</div>
+          <p class="plan-desc">For schools that need more room and multi-branch support.</p>
+          <div class="plan-price">
+            <span class="amount">&#8377;4,999</span>
+            <span class="period">/ month</span>
+          </div>
+          <ul class="plan-features">
+            <li>Up to 5 branches</li>
+            <li>Up to 1,500 students</li>
+            <li>All Starter features</li>
+            <li>Branch-wise reports</li>
+            <li>Staff roles &amp; permissions</li>
+            <li>Priority support</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="login.html">Start free trial</a>
+        </div>
+        <div class="price-card">
+          <div class="plan-name">Institution</div>
+          <p class="plan-desc">For school groups with multiple campuses and custom needs.</p>
+          <div class="plan-price">
+            <span class="amount">Custom</span>
+            <span class="period">&nbsp;</span>
+          </div>
+          <ul class="plan-features">
+            <li>Unlimited branches</li>
+            <li>Unlimited students</li>
+            <li>All Growth features</li>
+            <li>Consolidated group reports</li>
+            <li>Dedicated onboarding</li>
+            <li>Phone &amp; email support</li>
+          </ul>
+          <a class="btn btn-outline btn-block" href="login.html">Contact sales</a>
+        </div>
+      </div>
+      <p class="pricing-note">Prices are indicative for the prototype. Final pricing may vary based on school size and requirements.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <h2>Ready to simplify your school operations?</h2>
+          <p>See how KalvineX brings students, staff, attendance, and fees together in one clean system &mdash; for one campus or many.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="login.html">View product demo</a>
+          <a class="btn btn-outline" href="#modules">Explore modules</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">K</span>
+          <span>KalvineX</span>
+        </a>
+        <p>Simple school management software for K-12 schools in India. A product by Theryx.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#modules">Modules</a>
+        <a href="#pricing">Pricing</a>
+        <a href="login.html">Log in</a>
+      </div>
+      <div class="footer-meta">
+        <div>&copy; 2026 Theryx. All rights reserved.</div>
+        <div>KalvineX is a product by <a class="link" href="https://theryx.in" target="_blank" rel="noopener">theryx.in</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

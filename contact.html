@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Theryx</title>
+  <meta name="description" content="Get in touch with Theryx. Tell us about your needs and we'll help you find the right solution — KalvineX, Sales Board, Theryx Genie, or more.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#911825">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://theryx.in/contact.html">
+  <meta property="og:title" content="Contact Us | Theryx">
+  <meta property="og:description" content="Get in touch with Theryx. Tell us about your needs and we'll help you find the right solution — KalvineX, Sales Board, Theryx Genie, or more.">
+  <meta property="og:image" content="https://theryx.in/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Us | Theryx">
+  <meta name="twitter:description" content="Get in touch with Theryx. Tell us about your needs and we'll help you find the right solution — KalvineX, Sales Board, Theryx Genie, or more.">
+  <meta name="twitter:image" content="https://theryx.in/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">T</span>
+        <span>Theryx</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About us</a>
+        <a href="contact.html" class="active">Contact us</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="mailto:enquire@theryx.in">Email us</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About us</a>
+      <a href="contact.html" class="active">Contact us</a>
+    </div>
+  </header>
+
+  <!-- Page hero -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Contact Us</span>
+      <h1>Let’s start a conversation.</h1>
+      <p class="lead">Tell us about your needs, and we’ll help you find the right solution. Whether it’s KalvineX, Sales Board, Theryx Genie, or a new challenge &mdash; we’re here to help.</p>
+    </div>
+  </section>
+
+  <!-- Contact content -->
+  <section class="section">
+    <div class="container contact-layout">
+      <div class="contact-card">
+        <h2 style="font-size:22px; margin-bottom:6px; letter-spacing:-0.01em;">Send us a message</h2>
+        <p style="color:var(--muted); font-size:14px; margin-bottom:24px; line-height:1.7;">Share a few details and we’ll get back to you soon.</p>
+
+        <!-- NOTE FOR THE SITE OWNER: this form validates in the browser and shows a
+          success panel, but it does NOT send the enquiry anywhere yet. It is kept in
+          this browser session only. Before go-live, connect it to a real form
+          endpoint / inbox for enquire@theryx.in (e.g. Netlify Forms, Formspree, or
+          your email provider) and remove this note. Do not present a submitted
+          enquiry as received by Theryx until that endpoint is live. -->
+        <form id="contact-form" novalidate>
+          <div class="form-error-summary" id="form-error-summary" role="alert"></div>
+          <div class="form-group">
+            <label class="form-label" for="name">Full name *</label>
+            <input class="form-input" type="text" id="name" name="name" placeholder="Your full name" required minlength="2" autocomplete="name">
+            <p class="form-error" id="error-name">Please enter your full name (at least 2 characters).</p>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email address *</label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+            <p class="form-error" id="error-email">Please enter a valid email address.</p>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="phone">Phone number *</label>
+            <input class="form-input" type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required autocomplete="tel">
+            <p class="form-error" id="error-phone">Please enter a valid phone number (7–15 digits).</p>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="org">Company / School name</label>
+            <input class="form-input" type="text" id="org" name="organisation" placeholder="Your organisation name" autocomplete="organization">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="interest">Product of interest</label>
+            <select class="form-select" id="interest" name="interest">
+              <option value="kalvinex">KalvineX &mdash; School Management System</option>
+              <option value="sales-board">Sales Board &mdash; Sales Tracking Solution</option>
+              <option value="theryx-genie">Theryx Genie &mdash; AI-Powered Assistant</option>
+              <option value="other">Other / General enquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Message / Requirement *</label>
+            <textarea class="form-textarea" id="message" name="message" placeholder="Tell us a bit about your needs or the challenge you're looking to solve..." required minlength="10"></textarea>
+            <p class="form-error" id="error-message">Please tell us a little more (at least 10 characters).</p>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-note">We aim to get back to you within 1–2 business days once the form is connected to our inbox. You can also email us directly at <a href="mailto:enquire@theryx.in">enquire@theryx.in</a>.</p>
+        </form>
+        <div class="form-success" id="form-success" hidden>
+          <h3>Thank you — your message is ready to send</h3>
+          <p>Your enquiry has been checked and recorded in this browser session. Your reference number is <span class="ref" id="success-ref"></span>.</p>
+          <p>Product: <span class="ref" id="success-product"></span><br>We will reply to <span class="ref" id="success-email"></span>.</p>
+          <p class="form-success-note"><strong>Important:</strong> this preview does not send your message to Theryx yet — it is stored in this browser session only and is lost if you close or reload the page. Once the form is connected to the Theryx inbox (enquire@theryx.in), enquiries will be delivered there. Until then, please also email <a href="mailto:enquire@theryx.in">enquire@theryx.in</a> directly if your enquiry is urgent.</p>
+          <p style="margin-top:16px;"><button type="button" class="btn btn-outline" id="send-another">Send another message</button></p>
+        </div>
+      </div>
+
+      <div class="contact-details">
+        <h3>Reach us directly</h3>
+        <p>Prefer to reach out directly? Use the details below and we’ll be happy to help.</p>
+
+        <div class="detail-list">
+          <div class="detail-item">
+            <div class="detail-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z" fill="none" stroke="none"/><path d="M4 6h16v12H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+            </div>
+            <div>
+              <span class="label">Email</span>
+              <a class="value" href="mailto:enquire@theryx.in">enquire@theryx.in</a>
+            </div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <div>
+              <span class="label">Website</span>
+              <a class="value" href="https://theryx.in" target="_blank" rel="noopener">theryx.in</a>
+            </div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="label">Location</span>
+              <span class="value">India</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <strong>Looking for a school management solution?</strong><br>
+          Explore KalvineX &mdash; our school management system for K-12 schools. You can view the live demo right now.
+          <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn btn-outline btn-sm" href="kalvinex-demo/index.html" target="_blank" rel="noopener">View KalvineX demo</a>
+            <a class="btn btn-ghost btn-sm" href="products.html#kalvinex">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">T</span>
+            <span>Theryx</span>
+          </a>
+          <p>Your trusted partner in practical solutions.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Products</h4>
+            <ul>
+              <li><a href="products.html#kalvinex">KalvineX</a></li>
+              <li><a href="products.html#sales-board">Sales Board</a></li>
+              <li><a href="products.html#theryx-genie">Theryx Genie</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Get in touch</h4>
+            <ul>
+              <li><a href="mailto:enquire@theryx.in">enquire@theryx.in</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Theryx. All rights reserved.</span>
+        <span>Smart Solutions. Real Growth.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

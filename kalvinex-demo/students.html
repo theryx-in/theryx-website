@@ -1,0 +1,235 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Students - KalvineX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark sm">K</span>
+        <div>
+          <span class="sidebar-brand-name">KalvineX</span>
+          <span class="sidebar-brand-sub">Greenfield Public School</span>
+        </div>
+      </div>
+      <div class="sidebar-section">
+        <span class="sidebar-label">Main</span>
+        <a class="nav-item" href="dashboard.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>Dashboard</span></a>
+        <a class="nav-item active" href="students.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></span><span>Students</span></a>
+        <a class="nav-item" href="teachers.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><span>Teachers</span></a>
+        <a class="nav-item" href="attendance.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l2 2 4-4"/><path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></span><span>Attendance</span></a>
+        <a class="nav-item" href="fees.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span>Fees</span></a>
+      </div>
+      <div class="sidebar-section">
+        <span class="sidebar-label">Other</span>
+        <a class="nav-item" href="index.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg></span><span>Back to website</span></a>
+      </div>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-foot">
+        <div class="school-card">
+          <div class="school-avatar">GP</div>
+          <div>
+            <span class="school-card-name">Greenfield Public School</span>
+            <span class="school-card-meta">Growth plan &bull; 3 branches</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="page-title">
+            <h1>Students</h1>
+            <p>Manage student records and admissions</p>
+          </div>
+          <div class="branch-switch">
+            <label for="branch">Branch</label>
+            <select class="form-select sm" id="branch">
+              <option value="all" selected>All branches</option>
+              <option value="main">Main Campus</option>
+              <option value="north">North Wing</option>
+              <option value="primary">Primary Block</option>
+            </select>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="badge badge-blue">AY 2026-27</span>
+          <div class="user-chip">
+            <div class="avatar">AR</div>
+            <div class="user-chip-info">
+              <span class="user-chip-name">Anita Rao</span>
+              <span class="user-chip-role">School Admin</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h2>All students</h2>
+            <p>1,248 students across 3 branches</p>
+          </div>
+          <div class="page-actions">
+            <button class="btn btn-outline">Export</button>
+            <button class="btn btn-primary">+ Add student</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="toolbar">
+            <div class="toolbar-left">
+              <div class="search-input">
+                <span class="input-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+                <input type="text" placeholder="Search by name or admission no...">
+              </div>
+              <select class="filter-select">
+                <option>All classes</option>
+                <option>Class 1</option>
+                <option>Class 5</option>
+                <option>Class 8</option>
+                <option>Class 10</option>
+              </select>
+              <select class="filter-select">
+                <option>All sections</option>
+                <option>Section A</option>
+                <option>Section B</option>
+                <option>Section C</option>
+              </select>
+              <select class="filter-select">
+                <option>All statuses</option>
+                <option>Active</option>
+                <option>Pending docs</option>
+                <option>Inactive</option>
+              </select>
+            </div>
+            <div class="toolbar-right">
+              <span class="small muted">Showing 10 of 1,248</span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Student</th>
+                  <th>Class / Section</th>
+                  <th>Branch</th>
+                  <th>Guardian</th>
+                  <th>Phone</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="td-name">Aarav Sharma</span><span class="td-sub">ADM-2026-1248</span></td>
+                  <td>Class 8 - A</td>
+                  <td>Main Campus</td>
+                  <td>Rajesh Sharma</td>
+                  <td>+91 98765 43210</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Diya Patel</span><span class="td-sub">ADM-2026-1247</span></td>
+                  <td>Class 5 - B</td>
+                  <td>Primary Block</td>
+                  <td>Mehul Patel</td>
+                  <td>+91 98123 45678</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Mohammed Irfan</span><span class="td-sub">ADM-2026-1246</span></td>
+                  <td>Class 10 - A</td>
+                  <td>North Wing</td>
+                  <td>Salim Khan</td>
+                  <td>+91 97456 12345</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Sneha Reddy</span><span class="td-sub">ADM-2026-1245</span></td>
+                  <td>Class 6 - C</td>
+                  <td>Main Campus</td>
+                  <td>Venkat Reddy</td>
+                  <td>+91 96543 21098</td>
+                  <td><span class="badge badge-yellow">Pending docs</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Arjun Nair</span><span class="td-sub">ADM-2026-1244</span></td>
+                  <td>Class 3 - A</td>
+                  <td>Primary Block</td>
+                  <td>Suresh Nair</td>
+                  <td>+91 99887 76655</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Priya Menon</span><span class="td-sub">ADM-2026-1243</span></td>
+                  <td>Class 9 - B</td>
+                  <td>North Wing</td>
+                  <td>Anil Menon</td>
+                  <td>+91 91234 56789</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Karthik Iyer</span><span class="td-sub">ADM-2026-1242</span></td>
+                  <td>Class 7 - A</td>
+                  <td>Main Campus</td>
+                  <td>Ramesh Iyer</td>
+                  <td>+91 95678 90123</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Ananya Gupta</span><span class="td-sub">ADM-2026-1241</span></td>
+                  <td>Class 4 - B</td>
+                  <td>Primary Block</td>
+                  <td>Vikram Gupta</td>
+                  <td>+91 94321 87654</td>
+                  <td><span class="badge badge-red">Inactive</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Rohan Verma</span><span class="td-sub">ADM-2026-1240</span></td>
+                  <td>Class 10 - B</td>
+                  <td>North Wing</td>
+                  <td>Deepak Verma</td>
+                  <td>+91 93210 98765</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="td-name">Meera Krishnan</span><span class="td-sub">ADM-2026-1239</span></td>
+                  <td>Class 2 - A</td>
+                  <td>Primary Block</td>
+                  <td>Krishnan S.</td>
+                  <td>+91 98760 54321</td>
+                  <td><span class="badge badge-green">Active</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-footer">
+            <span>Showing 1&ndash;10 of 1,248 students</span>
+            <div class="pagination">
+              <button class="page-btn">Prev</button>
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <button class="page-btn">...</button>
+              <button class="page-btn">125</button>
+              <button class="page-btn">Next</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

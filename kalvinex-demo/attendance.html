@@ -1,0 +1,271 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance - KalvineX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark sm">K</span>
+        <div>
+          <span class="sidebar-brand-name">KalvineX</span>
+          <span class="sidebar-brand-sub">Greenfield Public School</span>
+        </div>
+      </div>
+      <div class="sidebar-section">
+        <span class="sidebar-label">Main</span>
+        <a class="nav-item" href="dashboard.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>Dashboard</span></a>
+        <a class="nav-item" href="students.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></span><span>Students</span></a>
+        <a class="nav-item" href="teachers.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><span>Teachers</span></a>
+        <a class="nav-item active" href="attendance.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l2 2 4-4"/><path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></span><span>Attendance</span></a>
+        <a class="nav-item" href="fees.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span>Fees</span></a>
+      </div>
+      <div class="sidebar-section">
+        <span class="sidebar-label">Other</span>
+        <a class="nav-item" href="index.html"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg></span><span>Back to website</span></a>
+      </div>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-foot">
+        <div class="school-card">
+          <div class="school-avatar">GP</div>
+          <div>
+            <span class="school-card-name">Greenfield Public School</span>
+            <span class="school-card-meta">Growth plan &bull; 3 branches</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="page-title">
+            <h1>Attendance</h1>
+            <p>Mark and track daily attendance</p>
+          </div>
+          <div class="branch-switch">
+            <label for="branch">Branch</label>
+            <select class="form-select sm" id="branch">
+              <option value="main" selected>Main Campus</option>
+              <option value="north">North Wing</option>
+              <option value="primary">Primary Block</option>
+            </select>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="badge badge-blue">AY 2026-27</span>
+          <div class="user-chip">
+            <div class="avatar">AR</div>
+            <div class="user-chip-info">
+              <span class="user-chip-name">Anita Rao</span>
+              <span class="user-chip-role">School Admin</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h2>Daily attendance</h2>
+            <p>Main Campus &bull; Tuesday, 08 December 2026</p>
+          </div>
+          <div class="page-actions">
+            <button class="btn btn-outline">Download report</button>
+            <button class="btn btn-primary">Save attendance</button>
+          </div>
+        </div>
+
+        <!-- Summary stats -->
+        <div class="attendance-stats">
+          <div class="att-stat">
+            <span class="label">Total students</span>
+            <div class="value">42</div>
+          </div>
+          <div class="att-stat">
+            <span class="label">Present</span>
+            <div class="value green">38</div>
+          </div>
+          <div class="att-stat">
+            <span class="label">Absent</span>
+            <div class="value red">3</div>
+          </div>
+          <div class="att-stat">
+            <span class="label">Late</span>
+            <div class="value yellow">1</div>
+          </div>
+        </div>
+
+        <!-- Controls + table -->
+        <div class="card">
+          <div class="toolbar">
+            <div class="attendance-controls">
+              <div class="control-field">
+                <label for="att-date">Date</label>
+                <input class="form-input" type="date" id="att-date" value="2026-12-08">
+              </div>
+              <div class="control-field">
+                <label for="att-class">Class</label>
+                <select class="form-select" id="att-class">
+                  <option>Class 8</option>
+                  <option>Class 7</option>
+                  <option>Class 9</option>
+                  <option>Class 10</option>
+                </select>
+              </div>
+              <div class="control-field">
+                <label for="att-section">Section</label>
+                <select class="form-select" id="att-section">
+                  <option>Section A</option>
+                  <option>Section B</option>
+                  <option>Section C</option>
+                </select>
+              </div>
+            </div>
+            <div class="toolbar-right">
+              <span class="badge badge-green"><span class="dot"></span> 90.5% present</span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width: 60px;">Roll</th>
+                  <th>Student name</th>
+                  <th>Admission no.</th>
+                  <th style="width: 300px;">Status</th>
+                  <th>Note</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>01</td>
+                  <td><span class="td-name">Aarav Sharma</span></td>
+                  <td>ADM-2026-1248</td>
+                  <td>
+                    <div class="radio-group">
+                      <label class="radio-pill"><input type="radio" name="s1" checked><span class="present">Present</span></label>
+                      <label class="radio-pill"><input type="radio" name="s1"><span class="absent">Absent</span></label>
+                      <label class="radio-pill"><input type="radio" name="s1"><span class="late">Late</span></label>
+                    </div>
+                  </td>
+                  <td class="muted small">—</td>
+                </tr>
+                <tr>
+                  <td>02</td>
+                  <td><span class="td-name">Aisha Begum</span></td>
+                  <td>ADM-2025-0981</td>
+                  <td>
+                    <div class="radio-group">
+                      <label class="radio-pill"><input type="radio" name="s2" checked><span class="present">Present</span></label>
+                      <label class="radio-pill"><input type="radio" name="s2"><span class="absent">Absent</span></label>
+                      <label class="radio-pill"><input type="radio" name="s2"><span class="late">Late</span></label>
+                    </div>
+                  </td>
+                  <td class="muted small">—</td>
+                </tr>
+                <tr>
+                  <td>03</td>
+                  <td><span class="td-name">Dev Patel</span></td>
+                  <td>ADM-2025-0975</td>
+                  <td>
+                    <div class="radio-group">
+                      <label class="radio-pill"><input type="radio" name="s3"><span class="present">Present</span></label>
+                      <label class="radio-pill"><input type="radio" name="s3" checked><span class="absent">Absent</span></label>
+                      <label class="radio-pill"><input type="radio" name="s3"><span class="late">Late</span></label>
+                    </div>
+                  </td>
+                  <td class="small" style="color:#b86a05;">Fever (informed)</td>
+                </tr>
+                <tr>
+                  <td>04</td>
+                  <td><span class="td-name">Harini Krishnan</span></td>
+                  <td>ADM-2025-0968</td>
+                  <td>
+                    <div class="radio-group">
+                      <label class="radio-pill"><input type="radio" name="s4" checked><span class="present">Present</span></label>
+                      <label class="radio-pill"><input type="radio" name="s4"><span class="absent">Absent</span></label>
+                      <label class="radio-pill"><input type="radio" name="s4"><span class="late">Late</span></label>
+                    </div>
+                  </td>
+                  <td class="muted small">—</td>
+                </tr>
+                <tr>
+                  <td>05</td>
+                  <td><span class="td-name">Karthik Iyer</span></td>
+                  <td>ADM-2026-1242</td>
+                  <td>
+                    <div class="radio-group">
+                      <label class="radio-pill"><input type="radio" name="s5"><span class="present">Present</span></label>
+                      <label class="radio-pill"><input type="radio" name="s5"><span class="absent">Absent</span></label>
+                      <label class="radio-pill"><input type="radio" name="s5" checked><span class="late">Late</span></label>
+                    </div>
+                  </td>
+                  <td class="small muted">Arrived 9:15 AM</td>
+                </tr>
+                <tr>
+                  <td>06</td>
+                  <td><span class="td-name">Meera Krishnan</span></td>
+                  <td>ADM-2026-1239</td>
+                  <td>
+                    <div class="radio-group">
+                      <label class="radio-pill"><input type="radio" name="s6" checked><span class="present">Present</span></label>
+                      <label class="radio-pill"><input type="radio" name="s6"><span class="absent">Absent</span></label>
+                      <label class="radio-pill"><input type="radio" name="s6"><span class="late">Late</span></label>
+                    </div>
+                  </td>
+                  <td class="muted small">—</td>
+                </tr>
+                <tr>
+                  <td>07</td>
+                  <td><span class="td-name">Nikhil Reddy</span></td>
+                  <td>ADM-2025-0952</td>
+                  <td>
+                    <div class="radio-group">
+                      <label class="radio-pill"><input type="radio" name="s7"><span class="present">Present</span></label>
+                      <label class="radio-pill"><input type="radio" name="s7" checked><span class="absent">Absent</span></label>
+                      <label class="radio-pill"><input type="radio" name="s7"><span class="late">Late</span></label>
+                    </div>
+                  </td>
+                  <td class="muted small">No information</td>
+                </tr>
+                <tr>
+                  <td>08</td>
+                  <td><span class="td-name">Pooja Sharma</span></td>
+                  <td>ADM-2025-0948</td>
+                  <td>
+                    <div class="radio-group">
+                      <label class="radio-pill"><input type="radio" name="s8" checked><span class="present">Present</span></label>
+                      <label class="radio-pill"><input type="radio" name="s8"><span class="absent">Absent</span></label>
+                      <label class="radio-pill"><input type="radio" name="s8"><span class="late">Late</span></label>
+                    </div>
+                  </td>
+                  <td class="muted small">—</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-footer">
+            <span>Showing 8 of 42 students in Class 8 - A</span>
+            <div style="display:flex; gap:10px;">
+              <button class="btn btn-outline btn-sm">Mark all present</button>
+              <button class="btn btn-primary btn-sm">Save attendance</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

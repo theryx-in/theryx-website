@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in - KalvineX</title>
+  <meta name="description" content="Log in to KalvineX to manage your school operations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+  <div class="auth-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">K</span>
+      <span>KalvineX</span>
+    </a>
+  </div>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <div class="auth-card-header">
+        <h1>Welcome back</h1>
+        <p>Log in to manage your school. This is a prototype &mdash; use the demo login to continue.</p>
+      </div>
+
+      <form action="dashboard.html" method="get">
+        <div class="form-group">
+          <label class="form-label" for="school">School / Workspace</label>
+          <div class="input-wrap">
+            <span class="input-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l1-5h16l1 5"/><path d="M3 9v10a1 1 0 001 1h16a1 1 0 001-1V9"/><path d="M9 21v-6h6v6"/></svg>
+            </span>
+            <input class="form-input" type="text" id="school" name="school" value="Greenfield Public School" placeholder="Your school name">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="email">Email address</label>
+          <div class="input-wrap">
+            <span class="input-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z" fill="none" stroke="none"/><path d="M4 6h16v12H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+            </span>
+            <input class="form-input" type="email" id="email" name="email" value="admin@greenfield.edu.in" placeholder="you@school.edu.in">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="password">Password</label>
+            <a class="link small" href="#">Forgot password?</a>
+          </div>
+          <div class="input-wrap">
+            <span class="input-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 118 0v4"/></svg>
+            </span>
+            <input class="form-input" type="password" id="password" name="password" value="demo1234" placeholder="Enter your password">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="role">Sign in as</label>
+          <select class="form-select" id="role" name="role">
+            <option value="admin" selected>School Admin</option>
+            <option value="teacher">Teacher</option>
+            <option value="staff">Office Staff</option>
+          </select>
+          <p class="form-hint">Role-based access. The demo opens the School Admin view.</p>
+        </div>
+
+        <div class="form-group">
+          <label class="checkbox-row">
+            <input type="checkbox" checked>
+            <span>Remember this device</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Log in to dashboard</button>
+      </form>
+
+      <div class="demo-creds">
+        <strong>Demo credentials (prototype)</strong><br>
+        Email: admin@greenfield.edu.in &nbsp;|&nbsp; Password: demo1234
+      </div>
+
+      <div class="auth-footer">
+        New to KalvineX? <a class="link" href="index.html#pricing">View plans</a>
+      </div>
+    </div>
+  </main>
+
+  <div class="auth-meta">
+    &copy; 2026 Theryx. KalvineX is a product by <a class="link" href="https://theryx.in" target="_blank" rel="noopener">theryx.in</a>.
+  </div>
+</body>
+</html>
