@@ -282,5 +282,5 @@ button { cursor: pointer; }
 .btn:disabled { background: #DDE1E8; color: #6B7280; border-color: transparent; opacity: 1; cursor: not-allowed; transform: none; box-shadow: none; }
 .demo-note { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
 
-/* Serif headings — Home page trial only */
-body.home h1, body.home h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
+/* Serif headings — all pages, h1/h2 only; body stays Inter */
+h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
