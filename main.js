@@ -19,33 +19,6 @@
 
 
 
-  // Maze-line wipe — orange line draws across on page change
-  var wipeEl = document.querySelector('.page-wipe');
-  function playWipe() {
-    if (!wipeEl) return;
-    document.body.classList.remove('wiping');
-    void wipeEl.offsetWidth;
-    document.body.classList.add('wiping');
-  }
-  if (wipeEl) {
-    wipeEl.addEventListener('animationend', function () {
-      document.body.classList.remove('wiping');
-    });
-    requestAnimationFrame(function () {
-      requestAnimationFrame(function () { playWipe(); });
-    });
-    document.addEventListener('click', function (e) {
-      var a = e.target.closest('a[href]');
-      if (!a) return;
-      var href = a.getAttribute('href');
-      if (!href || href.indexOf('.html') === -1 || href.indexOf('#') === 0) return;
-      if (a.target === '_blank' || e.metaKey || e.ctrlKey || e.shiftKey) return;
-      e.preventDefault();
-      playWipe();
-      setTimeout(function () { window.location.href = a.href; }, 900);
-    });
-  }
-
   // Pre-select product on the contact form (e.g., contact.html?product=digimark)
   var params = new URLSearchParams(window.location.search);
   var product = params.get('product');
