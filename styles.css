@@ -341,8 +341,8 @@ h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
 .genie-wrap { position: relative; display: inline-flex; width: 36px; height: 36px; flex-shrink: 0; }
 .genie-wrap img { width: 36px; height: 36px; flex-shrink: 0; }
 .genie-trail-svg { position: absolute; left: 0; top: -8px; width: 160px; height: 56px; overflow: visible; pointer-events: none; }
-.genie-trail { fill: none; stroke: #F58220; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 95 450; animation: orbitAndFade 3.75s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+.genie-trail { fill: none; stroke: #F58220; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 0 400; animation: trailDraw 3.75s linear infinite; }
 .genie-spark { fill: #F58220; opacity: 0; animation: sparkPulse 3.75s ease-in-out infinite; }
-@keyframes orbitAndFade { 0% { stroke-dashoffset: 95; opacity: 0; } 12% { opacity: 1; } 72% { opacity: 1; } 90% { stroke-dashoffset: -335; opacity: 0; } 100% { stroke-dashoffset: -335; opacity: 0; } }
+@keyframes trailDraw { 0% { stroke-dasharray: 0 400; opacity: 0; } 8% { opacity: 1; } 78% { stroke-dasharray: 400 400; opacity: 1; } 92%, 100% { stroke-dasharray: 400 400; opacity: 0; } }
 @keyframes sparkPulse { 0%, 10% { opacity: 0; transform: scale(0.5); } 20% { opacity: 1; transform: scale(1); } 35%, 100% { opacity: 0; transform: scale(0.5); } }
 @media (prefers-reduced-motion: reduce) { .genie-trail, .genie-spark { animation: none; opacity: 0; } }
