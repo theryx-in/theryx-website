@@ -39,7 +39,7 @@ button { cursor: pointer; }
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 9px; border: 1px solid transparent; font-size: 15px; font-weight: 600; transition: all 0.18s ease; white-space: nowrap; }
-.btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(31,45,80,0.15); }
+.btn:hover { transform: translateY(-1px); }
 .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 1px 2px rgba(245,130,32,0.25); }
 .btn-primary:hover { background: #D96F0F; color: #fff; }
 .btn-outline { background: transparent; border-color: #d5dbe5; color: var(--text); }
@@ -220,9 +220,7 @@ button { cursor: pointer; }
 }
 /* Product listing */
 .product-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
-.product-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
-.product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(31,45,80,0.12); border-color: #F6C89E; }
-.product-card.featured:hover { box-shadow: 0 12px 28px rgba(245,130,32,0.18); }
+.product-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; }
 .product-card.featured { border-color: #F6C89E; box-shadow: 0 4px 16px rgba(245,130,32,0.12); }
 .product-label { display: inline-flex; align-self: flex-start; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; margin-bottom: 16px; background: #f3f5f8; color: #5a6676; }
 .product-label.blue { background: var(--primary-soft); color: #1F2D50; }
@@ -275,4 +273,17 @@ button { cursor: pointer; }
 .hero-tagline { font-size: 19px; line-height: 1.6; color: var(--muted); margin: 0 0 28px; }
 .hero-tagline strong { color: var(--text); font-weight: 600; }
 
+}
+
+/* Maze-line wipe — a thin orange line draws across the screen on page
+   change, like the Maze-to-Line logo straightening into a line */
+.page-wipe { position: fixed; left: 0; right: 0; top: 50%; height: 3px; background: var(--accent); transform: scaleX(0); transform-origin: left center; pointer-events: none; z-index: 9999; }
+body.wiping .page-wipe { animation: maze-wipe 0.5s ease forwards; }
+@keyframes maze-wipe {
+  0% { transform: scaleX(0); opacity: 1; }
+  60% { transform: scaleX(1); opacity: 1; }
+  100% { transform: scaleX(1); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.wiping .page-wipe { animation: none; }
 }
