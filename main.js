@@ -18,42 +18,6 @@
   }
 
 
-  // Scroll reveal — Home page sections appear only after you scroll to
-  // them, and the previous section fades away as it leaves the top.
-  var revealEls = document.querySelectorAll('.reveal');
-  function revealCheck() {
-    var vh = window.innerHeight;
-    revealEls.forEach(function (el) {
-      var r = el.getBoundingClientRect();
-      if (r.bottom <= vh * 0.2) {
-        // scrolled past — fade the previous section away
-        el.classList.add('passed');
-        el.classList.remove('visible');
-      } else if (r.top < vh * 0.75 && r.bottom > vh * 0.2) {
-        // in view — show it
-        el.classList.add('visible');
-        el.classList.remove('passed');
-      } else {
-        // not reached yet — stay hidden
-        el.classList.remove('visible');
-        el.classList.remove('passed');
-      }
-    });
-  }
-  if (revealEls.length) {
-    var revealTicking = false;
-    function revealOnScroll() {
-      if (revealTicking) return;
-      revealTicking = true;
-      requestAnimationFrame(function () { revealCheck(); revealTicking = false; });
-    }
-    window.addEventListener('scroll', revealOnScroll, { passive: true });
-    window.addEventListener('resize', revealOnScroll);
-    window.addEventListener('touchmove', revealOnScroll, { passive: true });
-    window.addEventListener('load', revealCheck);
-    revealCheck();
-  }
-
   // Pre-select product on the contact form (e.g., contact.html?product=digimark)
   var params = new URLSearchParams(window.location.search);
   var product = params.get('product');
