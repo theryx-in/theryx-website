@@ -332,7 +332,7 @@ h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
 .genie-wrap .genie-wisp3 { animation: genie-rise 2.8s ease-in-out 0.7s infinite; }
 
 /* Genie orbits the word: rises from the lamp, circles the word Genie, fades as it nears G */
-.genie-orbit { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: none; offset-path: path("M36,20 A48,28 0 1,1 35,20"); animation: genie-travel 3.6s linear infinite; }
+.genie-orbit { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: none; offset-path: path("M36,20 C36,-14 124,-14 124,18 C124,50 46,50 46,20"); animation: genie-travel 3.6s linear infinite; }
 .genie-figure { width: 20px; height: 28px; transform: translate(-50%, -90%); overflow: visible; }
 @keyframes genie-travel { 0% { offset-distance: 0%; opacity: 0; } 10% { opacity: 1; } 78% { opacity: 1; } 92%, 100% { offset-distance: 100%; opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .genie-orbit { animation: none; opacity: 0; } }
