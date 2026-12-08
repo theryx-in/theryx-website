@@ -311,5 +311,15 @@ h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
 @keyframes mega-ping { 0% { transform: scale(0.7); opacity: 0; } 30% { opacity: 1; } 100% { transform: scale(1.25); opacity: 0; } }
 .anim-bars .bar { transform-origin: bottom; transform-box: fill-box; animation: bar-rise 2.2s ease-in-out infinite; }
 .anim-bars .bar2 { animation-delay: 0.25s; } .anim-bars .bar3 { animation-delay: 0.5s; } .anim-bars .bar4 { animation-delay: 0.75s; }
-@keyframes bar-rise { 0% { transform: scaleY(0.15); opacity: 0; } 15% { opacity: 1; } 55% { transform: scaleY(1); opacity: 1; } 75% { transform: scaleY(1); opacity: 1; } 88% { transform: scaleY(1); opacity: 0; } 100% { transform: scaleY(0.15); opacity: 0; } }
+@keyframes bar-rise { 0% { transform: scaleY(0.15); } 55% { transform: scaleY(1); } 100% { transform: scaleY(1); } }
+.anim-bars .bars-group { animation: bars-flash 2.2s ease-in-out infinite; }
+@keyframes bars-flash { 0%, 72% { opacity: 1; } 84% { opacity: 0; } 92% { opacity: 0; } 100% { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .anim-icon * { animation: none !important; } }
+
+/* Genie: approved PNG lamp + animated wisp rising out of it */
+.genie-wrap { position: relative; display: inline-flex; width: 28px; height: 28px; flex-shrink: 0; }
+.genie-wrap img { width: 28px; height: 28px; flex-shrink: 0; }
+.genie-wisp-svg { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.genie-wrap .genie-wisp { transform-origin: 21px 12px; animation: genie-rise 2.8s ease-in-out infinite; }
+.genie-wrap .genie-wisp2 { animation: genie-rise 2.8s ease-in-out 0.35s infinite; }
+.genie-wrap .genie-wisp3 { animation: genie-rise 2.8s ease-in-out 0.7s infinite; }
