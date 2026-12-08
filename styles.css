@@ -269,6 +269,6 @@ button { cursor: pointer; }
 /* Brand with TX mark */
 .brand-mark { background: transparent; width: 44px; height: 30px; border-radius: 0; }
 .brand-mark svg { width: 44px; height: 26px; display: block; }
-.brand-x { color: var(--accent); } /* X is vibrant orange #F58220 */
+.brand-x { color: var(--accent); margin: 0; padding: 0; } /* X is vibrant orange #F58220 */
 .hero-tagline { font-size: 19px; line-height: 1.6; color: var(--muted); margin: 0 0 28px; }
 .hero-tagline strong { color: var(--text); font-weight: 600; }
