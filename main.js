@@ -90,9 +90,10 @@
     return { ok: errors.length === 0, name: name, email: email, message: message };
   }
 
+  // Clear a field's error as the user types. Errors are shown only after
+  // the user clicks Send (validate() on submit) — never while drafting.
   Object.keys(fields).forEach(function (key) {
     fields[key].addEventListener('input', function () { setError(key, false); });
-    fields[key].addEventListener('blur', function () { validate(); });
   });
 
   form.addEventListener('submit', function (e) {
