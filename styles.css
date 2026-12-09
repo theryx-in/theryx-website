@@ -347,7 +347,8 @@ h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
 @keyframes sparkPulse { 0%, 10% { opacity: 0; transform: scale(0.5); } 20% { opacity: 1; transform: scale(1); } 35%, 100% { opacity: 0; transform: scale(0.5); } }
 @media (prefers-reduced-motion: reduce) { .genie-trail, .genie-spark { animation: none; opacity: 0; } }
 
-/* KandheX peacock — crest pulses one by one, then the feather eye breathes; head stays still */
+/* KandheX peacock — bigger than the other symbols so the head, crest and feather read clearly */
+.anim-peacock { width: 36px; height: 36px; }
 .anim-peacock .crest-dot { animation: crest-pulse 3s ease-in-out infinite; }
 .anim-peacock .crest-dot2 { animation-delay: 0.2s; }
 .anim-peacock .crest-dot3 { animation-delay: 0.4s; }
