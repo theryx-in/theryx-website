@@ -27,16 +27,18 @@
     select.value = product;
   }
 
-  // Contact form validation + success panel.
-  // NOTE: this validates in the browser and records the enquiry in this
-  // browser session only (window.__theryxEnquiries). It does NOT send the
-  // enquiry to Theryx — there is no form endpoint / inbox connected yet.
-  // Before go-live, wire the submit handler to a real form endpoint for
-  // enquire@theryx.in (e.g. Netlify Forms, Formspree, or the email provider)
-  // and update the success text. Do not present an enquiry as received
-  // by Theryx until that endpoint is live.
+  // Contact form validation + submit.
+  // Wired to Web3Forms (free, 250 submissions/month): the form POSTs to
+  // https://api.web3forms.com/submit and the enquiry is emailed to
+  // enquire@theryx.in. The access key is public by design — Web3Forms
+  // describes it as an alias for the inbox address, not a secret.
+  // The success panel is shown only after the endpoint confirms receipt;
+  // on failure the form stays visible with an error message.
   var form = document.getElementById('contact-form');
   if (!form) return;
+
+  var submitBtn = form.querySelector('button[type="submit"]');
+  var submitBtnLabel = submitBtn ? submitBtn.textContent : '';
 
   var fields = {
     name: document.getElementById('name'),
@@ -103,28 +105,64 @@
     }
     var ref = 'THX-' + new Date().getFullYear() + '-' +
       String(Math.floor(100 + Math.random() * 900));
+    var prodLabel = select && select.options[select.selectedIndex]
+      ? select.options[select.selectedIndex].textContent : '';
     var enquiry = {
       ref: ref,
       name: result.name,
       email: result.email,
       phone: fields.phone.value.trim(),
       organisation: document.getElementById('org').value.trim(),
-      interest: select ? select.value : '',
+      interest: prodLabel,
       message: result.message,
       at: new Date().toISOString()
     };
-    // Session-only record — NOT sent to Theryx. See note above.
-    window.__theryxEnquiries = window.__theryxEnquiries || [];
-    window.__theryxEnquiries.push(enquiry);
 
-    document.getElementById('success-ref').textContent = ref;
-    document.getElementById('success-email').textContent = result.email;
-    var prodLabel = select && select.options[select.selectedIndex]
-      ? select.options[select.selectedIndex].textContent : '';
-    document.getElementById('success-product').textContent = prodLabel;
-    form.hidden = true;
-    success.hidden = false;
-    success.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    // Send the enquiry to enquire@theryx.in via Web3Forms.
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+    }
+    var fd = new FormData();
+    fd.append('access_key', '7de60295-f674-441c-8788-798b96b827bd');
+    fd.append('subject', 'New enquiry from theryx.in — ' + prodLabel + ' — ' + ref);
+    fd.append('from_name', result.name);
+    fd.append('replyto', result.email);
+    fd.append('name', result.name);
+    fd.append('email', result.email);
+    fd.append('phone', enquiry.phone);
+    fd.append('organisation', enquiry.organisation);
+    fd.append('interest', prodLabel);
+    fd.append('message', result.message);
+    fd.append('reference', ref);
+
+    fetch('https://api.web3forms.com/submit', { method: 'POST', body: fd })
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = submitBtnLabel;
+        }
+        if (!data || !data.success) {
+          summary.textContent = 'Something went wrong sending your message. Please try again, or email enquire@theryx.in directly.';
+          summary.classList.add('visible');
+          return;
+        }
+        document.getElementById('success-ref').textContent = ref;
+        document.getElementById('success-email').textContent = result.email;
+        document.getElementById('success-product').textContent = prodLabel;
+        form.hidden = true;
+        success.hidden = false;
+        success.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      })
+      .catch(function () {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = submitBtnLabel;
+        }
+        summary.textContent = 'Something went wrong sending your message. Please try again, or email enquire@theryx.in directly.';
+        summary.classList.add('visible');
+      });
   });
 
   var again = document.getElementById('send-another');
