@@ -347,12 +347,15 @@ h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
 @keyframes sparkPulse { 0%, 10% { opacity: 0; transform: scale(0.5); } 20% { opacity: 1; transform: scale(1); } 35%, 100% { opacity: 0; transform: scale(0.5); } }
 @media (prefers-reduced-motion: reduce) { .genie-trail, .genie-spark { animation: none; opacity: 0; } }
 
+/* Status tag pinned to the top-right corner of a product card */
+.product-card { position: relative; }
+.card-corner-tag { position: absolute; top: 16px; right: 16px; }
 /* KandheX peacock — bigger than the other symbols so the head, crest and feather read clearly */
 .anim-peacock { width: 36px; height: 36px; }
-.anim-peacock .crest-dot { animation: crest-pulse 3s ease-in-out infinite; }
-.anim-peacock .crest-dot2 { animation-delay: 0.2s; }
-.anim-peacock .crest-dot3 { animation-delay: 0.4s; }
-@keyframes crest-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+.anim-peacock .crest-dot { transform-origin: center; transform-box: fill-box; animation: crest-pulse 3s ease-in-out infinite; }
+.anim-peacock .crest-dot2 { animation-delay: 0.28s; }
+.anim-peacock .crest-dot3 { animation-delay: 0.56s; }
+@keyframes crest-pulse { 0%, 40%, 100% { transform: scale(1); opacity: 1; } 15% { transform: scale(2.0); opacity: 0.6; } }
 .anim-peacock .feather-eye { transform-origin: center; transform-box: fill-box; animation: feather-breathe 3s ease-in-out 1s infinite; }
-@keyframes feather-breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.25); } }
+@keyframes feather-breathe { 0%, 45%, 100% { transform: scale(1); opacity: 1; } 65% { transform: scale(1.45); opacity: 0.75; } 85% { transform: scale(1); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .anim-peacock .crest-dot, .anim-peacock .feather-eye { animation: none !important; } }
