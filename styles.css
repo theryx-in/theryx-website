@@ -350,7 +350,7 @@ h1, h2 { font-family: var(--font-head); letter-spacing: 0; font-weight: 600; }
 /* Status tag pinned to the top-right corner of a product card */
 .product-card { position: relative; }
 .card-corner-tag { position: absolute; top: 16px; right: 16px; }
-/* KandheX peacock — bigger than the other symbols so the head, crest and feather read clearly */
+/* TheryX Core peacock — bigger than the other symbols so the head, crest and feather read clearly */
 .anim-peacock { width: 36px; height: 36px; }
 .anim-peacock .crest-dot { transform-origin: center; transform-box: fill-box; animation: crest-pulse 3s ease-in-out infinite; }
 .anim-peacock .crest-dot2 { animation-delay: 0.28s; }
